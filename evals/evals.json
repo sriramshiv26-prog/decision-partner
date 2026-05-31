@@ -1,0 +1,33 @@
+{
+  "skill_name": "decision-partner",
+  "evals": [
+    {
+      "id": 1,
+      "name": "career-job-offer",
+      "prompt": "I got a job offer from a startup (Series A, 50 people, deep tech). More responsibility, 20% higher base salary, but less stability than my current FAANG role. Current job is comfortable but I feel like I'm coasting. The startup role would be VP Engineering. I have a family (two kids, mortgage) and my spouse has a stable job. I have 3 days to decide. What should I do?",
+      "expected_output": "Should apply Deep Dive track. Addresses reversibility (hard to go back to FAANG seniority), stakeholder impact (family), second-order effects (career trajectory if startup succeeds vs fails), bias check (are you running FROM comfort or TO growth?), reversibility strategy, and clear recommendation with contingency.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "technical-architecture",
+      "prompt": "Our team is debating whether to migrate from monolith to microservices. Benefits: better scalability, independent deployments. Costs: increased complexity, more ops burden, 3 months of velocity loss during migration. We're pre-product-market fit with 6 months of runway. Some engineers want it now, some say wait. I'm stuck. What's the right call?",
+      "expected_output": "Should apply Standard track. Address: what does 'right' mean (speed to market vs long-term scalability?), stakeholder impacts (engineers vs business), reversibility (can you go back?), second-order effects (what happens if you migrate and fail to ship? If you don't migrate and grow too fast?), bias check (are engineers optimizing for interesting work or business needs?), feasibility given constraints.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "personal-time-allocation",
+      "prompt": "I'm trying to figure out how to spend my free time. I have maybe 8 hours/week. Options: (1) Learn a new skill (AI/ML) that could help my career. (2) Build a side business. (3) Focus on health (gym, better sleep). (4) Family time. I feel pulled in all directions. My current job is secure but I'm worried about relevance in 5 years. What matters more?",
+      "expected_output": "Should apply Standard-to-Deep Dive track. This is a values decision masquerading as a time allocation question. Should surface: what's driving the 'relevance worry'? Is it real or anxiety? Stakeholder impacts (family, career, health). Reversibility (all are mostly reversible). Opportunity costs (what happens if you don't do each?). Bias check (are you overweighting career risk?). Scenario planning (what's the 5-year outcome of each path?). Clear recommendation that acknowledges trade-offs.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "name": "business-pivot",
+      "prompt": "Our SaaS product has 2k customers, $500k ARR, but growth plateaued. We discovered customers actually want the data we're collecting more than our software. Two options: (1) Stay the course, optimize current product, chase profitability. (2) Pivot to data product, which means new engineering, new sales motion, high risk, but potential 10x upside. We have 18 months of runway. What would you do?",
+      "expected_output": "Should apply Deep Dive track (high stakes, irreversible impacts). Address: this is a strategic pivot, not just a product choice. Stakeholder impacts (employees, customers, investors). Reversibility (hard to go back once you pivot). Second-order effects (what happens to team culture? Customer relationships? What if pivot fails?). Bias checks (are we chasing FOMO? Overconfident about data product fit?). Opportunity cost (what's the upside of staying the course?). Feasibility given runway. Clear recommendation with implementation roadmap and 'if wrong' contingency.",
+      "files": []
+    }
+  ]
+}
