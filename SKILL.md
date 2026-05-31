@@ -235,6 +235,68 @@ Not "here are the options." A recommendation. With caveats. With contingencies. 
 
 ---
 
+## Memory-Backed Decision Making (Phase 2)
+
+This framework learns from your decisions over time, improving with each analysis.
+
+### Before Analysis: Pattern Recognition
+
+When you present a decision, the system:
+1. **Checks memory** for similar past decisions (same type, context, stakes)
+2. **Retrieves related outcomes** — what happened last time?
+3. **Surfaces patterns** — your recurring biases, success factors, confidence accuracy
+4. **Flags repeat mistakes** — "You had this exact bias on 3 career decisions"
+
+**Example:**
+```
+[RELATED DECISIONS FOUND]
+#1 Jun 2026 [CAREER] Match: 85%
+  Question: Should I take the management role?
+  Recommendation: Try 6 months, measure impact
+  Outcome: Completed - promoted faster than expected
+
+#2 Mar 2026 [CAREER] Match: 70%
+  Question: Accept senior engineer position?
+  Recommendation: Negotiate terms, take it
+  Outcome: Completed - happier with flexibility
+```
+
+### After Analysis: Learning & Reminders
+
+When you decide:
+1. **Decision is saved** with full analysis, recommendation, confidence level
+2. **Reminders scheduled** for 3m, 6m, 12m check-ins ("How did this work out?")
+3. **Patterns analyzed** across your decision history
+4. **Insights generated** on your decision-making patterns
+
+**Insights You'll See:**
+```
+[DECISION PATTERNS - LEARNINGS]
+
+Your most common bias: Optimism bias (75% of decisions)
+→ When deciding: explicitly estimate worst-case scenarios
+
+Decision type performance:
+• CAREER: 75% success rate
+• TECHNICAL: 100% success rate  
+• BUSINESS: 50% success rate
+
+Confidence calibration: Your 70%+ confidence = 78% actual success
+→ You're well-calibrated; trust your gut when you're confident
+```
+
+### Your Decision Journal
+
+Over time, you build a personal decision journal:
+- What you decided and why
+- What you recommended vs. what happened
+- Lessons learned from outcomes
+- Patterns in your thinking (biases, blind spots, strengths)
+
+This journal makes you a better decision-maker—you stop repeating mistakes and double down on what works.
+
+---
+
 ## Example: The Framework in Action
 
 **You:** "Should I start a side project or focus fully on my day job?"
